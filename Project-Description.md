@@ -1,4 +1,4 @@
-I will make a inventory management system for tire shops. This project will be node js with graphql API, and the frontend is a webapp with react.
+I will make an inventory management system for tire shops. This project will be node js with graphql API, and the frontend is a webapp with react.
 The database will store information about wheels, customers and transaction. 
 For the wheels part of info, it contains produced year, type number and price.
 For the customers part of info, it contains name, phone number, car number, car type, address and description of the person.
